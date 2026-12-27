@@ -1,0 +1,58 @@
+Mio Avatar — License
+
+Mio Avatar is half private, half public.
+
+PART 1 — PRIVATE: ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Yaban (Yaban-racing.com). All rights reserved.
+
+This part covers:
+- the Mio Avatar application and its own code;
+- the Mio kimono avatar (Mio.vrm); its terms of use are embedded in the file;
+- the animations made by Yaban (dances, sitting poses, drag, fall and get-up
+  movements, neutral pose, spin change);
+- the texts and pictures of this page.
+
+Mio Avatar is sold on Patreon:
+https://www.patreon.com/Yaban_racing/posts/mio-avatar-app-174789676
+
+To get a license, buy the Patreon post above. The license file is then sent
+to the buyer by email.
+
+A license is for the buyer only: one user, the buyer, may install and use
+Mio Avatar with it. It is forbidden to:
+- copy the application, its files or its license file;
+- resell, rent or give away Mio Avatar or its license, even for free;
+- let anyone other than the buyer use it;
+- publish its files, or get around its activation.
+
+No source code of Mio Avatar is published in this repository.
+
+PART 2 — PUBLIC: OPEN-SOURCE COMPONENTS AND FREE ASSETS
+
+Mio Avatar includes the components and assets below. They are not covered by
+Part 1: each keeps its own license, and its full license text is supplied with
+the application.
+
+- three.js — MIT — https://github.com/mrdoob/three.js
+- @pixiv/three-vrm and @pixiv/three-vrm-animation — MIT —
+  https://github.com/pixiv/three-vrm
+- wLipSync — MIT — https://github.com/mrxz/wLipSync
+  (includes uLipSync-derived components, with their notices)
+- AIRI — MIT, Copyright (c) 2024-PRESENT Neko Ayaka —
+  https://github.com/moeru-ai/airi (lip-sync vowel driver and profile, unmodified)
+- koffi — MIT — https://github.com/Koromix/koffi
+- bytenode — MIT — https://github.com/bytenode/bytenode
+- Electron — MIT, with the Chromium and third-party notices —
+  https://github.com/electron/electron
+- Amica — Copyright (c) 2023 Semper AI, pixiv Inc., MIT —
+  https://github.com/semperai/amica
+  Nine base animations: idle_loop, greeting (shortened for Mio Avatar), dance,
+  modelPose, peaceSign, shoot, showFullBody, spin, squat. The Amica README
+  states that its assets belong to their respective authors.
+- VRoid sample avatars A, B and C — pixiv VRoid Project, VRoid Hub license
+  embedded in each file: use by everyone, personal and corporate commercial use
+  allowed, redistribution and modification allowed, credit not required.
+
+The avatars and animations that users add to Mio Avatar belong to their own
+authors.
